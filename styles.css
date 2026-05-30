@@ -1,0 +1,19 @@
+/* スクロールバーを細くする */
+::-webkit-scrollbar {
+  width: 4px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #e5e7eb;
+  border-radius: 2px;
+}
+
+/* focus-ring をアクセントカラーに */
+input:focus,
+textarea:focus {
+  outline: none;
+  box-shadow: 0 0 0 2px #c15f3c40;
+  border-color: #c15f3c !important;
+}
